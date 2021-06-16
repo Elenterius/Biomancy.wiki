@@ -6,7 +6,7 @@ Things you need to craft your first [[Flesh Block]]:
 - 1x rotten flesh (**optional**, increases chance to spawn flesh blob)
 - 1x healing potion
 
-Click an empty cauldron with raw meat and fill it up. Add the bone meal and as the last step add the healing potion.
+Click an empty cauldron with raw meat and fill it up. Add the bone meal and as the last step add the healing potion.<br>
 <img src="https://github.com/Elenterius/Biomancy/blob/main/media/flesh_block_recipe.gif?raw=true" alt="flesh block recipe" width="50%"/>
 
 Either a [[Flesh Blob]] spawns that you kill for the [[Flesh Block]] **or** a flesh block formed in the cauldron which is retrieved by right clicking the cauldron.
