@@ -1,0 +1,5 @@
+- Millipedes (for boots; spider climbing)
+- Copepod's Leap (for pants; sneak+jump to riptide jump without water; free elytra launch boost)
+- Attuning Bane (attunes to the killed entity type and becomes Bane of x)
+- Quick Shot (for gun; decreases shoot delay)
+- Max Ammo (for gun; increases max ammo)
