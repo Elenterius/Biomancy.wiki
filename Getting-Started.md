@@ -16,4 +16,4 @@ Next you have to craft a [[Digester]]. The [[Digester]] takes in biomass and pro
 
 # Getting A Stomach
 When an adult Animal is killed by a player ith has an 40% chance to drop its stomach.
-[[Flesh Blobs|Flesh Blob]]
+[[Flesh Blobs|Flesh Blob]] also have a low chance to drop their stomach.
