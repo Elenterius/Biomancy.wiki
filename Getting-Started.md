@@ -13,3 +13,7 @@ Either a [[Flesh Blob]] spawns that you kill for the [[Flesh Block]] **or** a fl
 
 # Getting Biofuel
 Next you have to craft a [[Digester]]. The [[Digester]] takes in biomass and produces nutrient paste which is a solid biofuel that is used to power the [[Chewer]] and [[Decomposer]].
+
+# Getting A Stomach
+When an adult Animal is killed by a player ith has an 40% chance to drop its stomach.
+[[Flesh Blobs|Flesh Blob]]
