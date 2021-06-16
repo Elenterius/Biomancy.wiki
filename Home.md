@@ -7,3 +7,5 @@ Machines
 - [[Chewer]]
 - [[Decomposer]]
 - [[Evolution Pool]]
+
+[[Enchantments]]
