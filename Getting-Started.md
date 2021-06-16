@@ -1,5 +1,5 @@
 # Crafting Flesh Blocks
-Things you need to craft your first **flesh block**:
+Things you need to craft your first [[Flesh Block]]:
 
 - 5x raw meat (food)
 - 1x bone meal
@@ -9,7 +9,7 @@ Things you need to craft your first **flesh block**:
 Click an empty cauldron with raw meat and fill it up. Add the bone meal and as the last step add the healing potion.
 <img src="https://github.com/Elenterius/Biomancy/blob/main/media/flesh_block_recipe.gif?raw=true" alt="flesh block recipe" width="50%"/>
 
-Either a Flesh Blob spawns that you kill for the flesh block **or** a flesh block formed in the cauldron which is retrieved by right clicking the cauldron.
+Either a [[Flesh Blob]] spawns that you kill for the [[Flesh Block]] **or** a flesh block formed in the cauldron which is retrieved by right clicking the cauldron.
 
 # Getting Biofuel
-Next you have to craft a Digester. The Digester takes in biomass and produces nutrient paste which is a solid biofuel that is used to power the Chewer and Decomposer.
+Next you have to craft a [[Digester]]. The [[Digester]] takes in biomass and produces nutrient paste which is a solid biofuel that is used to power the [[Chewer]] and [[Decomposer]].
