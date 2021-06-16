@@ -1,4 +1,4 @@
-The digester is a bio-machine that converts raw biomass or crushed biomass into solid biofuel (nutrient paste) and an optional byproduct known as digestate.
+The Digester is a bio-machine that converts raw [[Biomass]] or crushed biomass into solid [[Biofuel]] (Nutrient Paste) and an optional byproduct known as [[Digestate]].
 
 To convert the biomass into biofuel the digester consumes 1 unit of water per tick.
 
