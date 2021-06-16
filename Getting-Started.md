@@ -3,7 +3,7 @@ Things you need to craft your first [[Flesh Block]]:
 
 - 5x raw meat (food)
 - 1x bone meal
-- 1x rotten flesh (**optional**, increases chance to spawn flesh blob)
+- 1x rotten flesh (**optional**, increases chance to spawn a [[Flesh Blob]])
 - 1x healing potion
 
 Click an empty cauldron with raw meat and fill it up. Add the bone meal and as the last step add the healing potion.<br>
