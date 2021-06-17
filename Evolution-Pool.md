@@ -1,0 +1,8 @@
+The Evolution Pool is a multi-block bio-machine that uses [[Mutagenic Bile|Items]] as fuel to craft Items.
+
+## Construction
+Place [[Flesh Stairs|Blocks]] in a 2x2 pattern so that they form a well.<br>
+Click with [[Mutagenic Bile|Items]] on any of the placed stairs and the multi-block is created.
+
+<img src="https://github.com/Elenterius/Biomancy/blob/main/media/evolution_pool_setup.png?raw=true" width="49%" />
+<img src="https://github.com/Elenterius/Biomancy/blob/main/media/evolution_pool.png?raw=true" width="49%" />
