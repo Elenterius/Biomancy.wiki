@@ -9,7 +9,7 @@ Resets the Love timer of Animals allowing them to breed immediately without dela
 ## Blood Sample
 Contains genetic material of a living Entity.
 - allows [[Mob Cloning|Flesh Blob#cloning-mobs]].
-- can be combined with a [[Oculus Key]]
+- can be combined with a [[Oculus Key|Items]]
 
 ## Mutagen Serum 
 Induces mutations in [[Flesh Blobs|Flesh Blob#cloning-mobs]] and some other mobs.
