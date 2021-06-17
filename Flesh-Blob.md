@@ -1,0 +1,20 @@
+<img src="https://github.com/Elenterius/Biomancy/blob/dev/media/flesh_cube_sus.png?raw=true" alt="Flesh Cube" width="40%" align="right"/>
+
+The Flesh Blob is a artificially created creature that is the main source for [[Flesh Blocks|Flesh Block]].
+- will pick up food and eat it
+- depending on the food quality has a higher chance to grow in its size
+- larger flesh blobs drop more [[Flesh Blocks|Flesh Block]] as loot
+- has a chance to drop a [[Oculus|Items]] and/or a [[Stomach|Items]]
+- can be injected with genetic material of several creatures using an [[Injection Device]]
+
+## Creation Process
+<img src="https://github.com/Elenterius/Biomancy/blob/dev/media/flesh_block_recipe.gif?raw=true" alt="Flesh Cube" width="40%" align="right"/>
+
+Click an empty cauldron with raw meat and fill it up.
+Add the bone meal and as the last step add the healing potion.
+
+Ingredient List:
+* 5x raw meat food
+* 1x bone meal
+* 1x rotten flesh (optional, increases chance to spawn an aggressive variant)
+* 1x healing potion
