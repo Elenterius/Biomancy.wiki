@@ -23,4 +23,4 @@ Ingredient List:
 ## Cloning Mobs
 By injecting a Flesh Blob with a [[Blood Sample|Reagents]] of a Living Entity and [[Mutagen Serum|Reagents]] it can be cloned.
 ### Boomling Creation
-A bombling is created by injecting Creeper and Cave Spider [[Blood Samples|Reagents]].
+A [[Boomling|Mobs]] is created by injecting Creeper and Cave Spider [[Blood Samples|Reagents]].
