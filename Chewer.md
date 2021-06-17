@@ -1,3 +1,11 @@
 The Chewer is a bio-machine that chews things, effectively crushing them into smaller parts.
 - consumes 2 [[Biofuel]] per tick
-- turns [[Raw Biomass|Biomass#raw-biomass]] into [[Crushed biomass|Biomass#crushed-biomass]]
+- turns [[Raw Biomass|Biomass#raw-biomass]] into [[Crushed Biomass|Biomass#crushed-biomass]]
+
+## Crushed Biomass Production
+Input          |Ticks |Output         |Output Amount
+---------------|------|---------------|-------------
+Poor Biomass   |100   |Crushed Biomass|2
+Average Biomass|190   |Crushed Biomass|4
+Good Biomass   |275   |Crushed Biomass|6
+Superb Biomass |300   |Crushed Biomass|8
