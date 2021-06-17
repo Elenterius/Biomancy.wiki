@@ -1,0 +1,4 @@
+- [[Flesh Blob]]
+- [[Fleshkin]]
+- Boomling (Pet/Weapon)
+  - A heat seeking potion delivery system. Combine with splash potion in crafting table to set potion effect. Sneak click to pick back up once thrown.
