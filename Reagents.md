@@ -31,4 +31,7 @@ Induce growth for Mobs and Plants, even for reeds, cactus & nether wart.
 Removes all potion effects, removes genetic material from flesh blobs.
 
 ## Decay Serum
-Strongly affects zombies.
+Causes flesh eating disease and strongly affects zombies.
+
+## Absorption Stimulant
+Grants stackable absorption health points.
