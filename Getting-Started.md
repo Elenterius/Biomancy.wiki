@@ -16,6 +16,6 @@ When an adult Animal is killed by a player it has an 40% chance to drop its stom
 [[Flesh Blobs|Flesh Blob]] also have a low chance to drop their stomach.
 
 # Getting Biofuel
-Next you have to craft a [[Digester]]. The [[Digester]] takes in [[Biomass]] and produces [[Nutrient Paste]] which is a [[Biofuel]] that is used to power the [[Chewer]] and [[Decomposer]].
+Next you have to craft a [[Digester]]. The [[Digester]] takes in [[Biomass]] and produces [[Nutrient Paste|Items]] which is a [[Biofuel]] that is used to power the [[Chewer]] and [[Decomposer]].
 
 You can utilize the [[Chewer]] to produce [[Crushed Biomass|Biomass]] for a more efficient way to produce [[Biofuel]] with the [[Digester]].
