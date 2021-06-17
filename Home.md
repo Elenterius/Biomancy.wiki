@@ -9,7 +9,11 @@ Machines
 - [[Evolution Pool]]
 
 [[Items]]
+
 [[Blocks]]
+
 [[Mobs]]
+
 [[Enchantments]]
+
 [[Reagents]]
