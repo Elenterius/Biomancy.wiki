@@ -11,11 +11,8 @@
     - Devour Mode: take items from player inventory and store them; on right click of a block with an inventory extract items from it
     - Replenish Mode: refill items in player main/off-hand; on right click of a block with an inventory fill it with items
 - Entity Storage Bag
-- Injection Device:
-    - force inject Mobs or Blocks with reagents (**some reagents can't be injected into everything**)
-    - loaded/unloaded via glass-vials/reagents in offhand and sneak clicking
-    - when empty it can extract blood from entities
+- [[Injection Device]]
 - Boomling-nade (heat seeking potion)
     - combine with splash potion in crafting table
     - sneak click to pick back up once thrown
-- Nutrient Paste/Bar (solid Biofuel)
+- Nutrient Paste & Nutrient Bar ([[Biofuel]])
