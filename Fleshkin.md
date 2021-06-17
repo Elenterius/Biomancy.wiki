@@ -15,5 +15,5 @@ Patrol Area      |wanders around its home position
 Seek and Destroy |seeks out and attacks any hostile entity
 
 ## Creation
-A Fleshkin is created by injecting a Flesh Blob with a [[Blood Sample|Reagents]] from a Player and [[Mutagen Serum|Reagents]].
+A Fleshkin has a 70% chance to be created by injecting a Flesh Blob with a [[Blood Sample|Reagents]] from a Player and [[Mutagen Serum|Reagents]].
 > **Note:** If the [[Flesh Blob]] is aggressive, the spawned Fleshkin will not have a Owner and attack you. 
