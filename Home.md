@@ -2,7 +2,7 @@ Welcome to the Biomancy wiki for v1.0.0-beta.2!
 
 [[Getting Started]]
 
-Machines
+Bio-Machines
 - [[Digester]]
 - [[Chewer]]
 - [[Decomposer]]
