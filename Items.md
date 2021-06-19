@@ -12,9 +12,7 @@
     - Leech Claw: reduced attack distance but leaches enemy health
     - Long Range Claw: features greater attack distance on critical hit, aoe harvest for blocks
 - Blighbringer Axe: reduces max health of enemies if your health is below 75% of the max health of the enemy
-- Enchantable Guns (accept some Bow/Crossbow enchantments)
-    - Tooth Gun: eats nutrient paste to reload ammo
-    - Withershot: eats wither skulls to reload ammo
+- [[Projectile Weapons]]
 - Boomling-nade (heat seeking potion)
     - combine with splash potion in crafting table
     - sneak click to pick back up once thrown
@@ -23,3 +21,4 @@
 - Nutrient Paste & Nutrient Bar ([[Biofuel]])
 - Digestate
   - compostable item, 70% chance to increase composter level
+  - used to craft clay and dirt
