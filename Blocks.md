@@ -13,7 +13,7 @@ Only authorized Users can use ownable Blocks. Use an [[Oculus Key|Items]] to add
 - Flesh Chest (Large Chest, keeps inventory)
 - Deep Gulge (Stores 32k of a single item, keeps inventory.)
 
-## Machines
+## Bio-Machines
 - [[Digester]]
 - [[Chewer]]
 - [[Decomposer]]
