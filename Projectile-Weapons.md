@@ -30,9 +30,9 @@ Guns are enchantable and accept some vanilla enchantments.
 
 ## Tooth Gun
 - shoots teeth
-- always consumes 3x [[Nutrient Paste|Items]] to reload ammo regardless how full your ammo is
+- consumes 3x [[Nutrient Paste|Items]] to reload ammo
 - attempts to auto reload after the last tooth was shoot
 
 ## Withershot
 - shoots small wither skulls that explode on impact
-- always consumes 1x Wither Skull to reload ammo regardless how full your ammo is
+- consumes 1x Wither Skull to reload ammo
