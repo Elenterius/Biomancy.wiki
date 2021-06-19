@@ -18,7 +18,7 @@
     - sneak click to pick back up once thrown
 
 ## Material
-- Nutrient Paste & Nutrient Bar ([[Biofuel]])
+- Nutrient Paste & Nutrient Bar (solid [[Biofuel]])
 - Digestate
   - compostable item, 70% chance to increase composter level
   - used to craft clay and dirt
