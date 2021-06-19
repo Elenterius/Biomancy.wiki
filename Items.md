@@ -22,3 +22,9 @@
 - Digestate
   - compostable item, 70% chance to increase composter level
   - used to craft clay and dirt
+- Keratin Filaments
+  - obtained from decomposing items containing Keratin such as Scutes, Leather, Wool, String, Feathers, etc.
+- Coarse Oxide Powder
+  - obtained from decomposing items containing Oxides such as Iron, Gold, Bones, Eggs, etc.
+- Silicate Paste
+  - obtained from decomposing items containing Silicates such as Gems, Shells, Redstone, Glowstone Dust, Andesite, Diorite, Granite, etc.
