@@ -8,7 +8,7 @@ Fire Rate         |Measured in Rounds Per Second (RPS), indicates how fast the g
 Accuracy          |Measured in percent as fraction (0.5 = 50%, 1 = 100%).<br>Projectiles are affected by gravity and drag which will result in less accurate shots if not accounted for.
 Ammo              |Shows current ammo and max ammo capacity.
 Reload Time       |Measured in seconds. Switching items will cancel the reload.
-Projectile Damage |how much damage one projectile will deal
+Projectile Damage |How much damage one projectile will deal
 
 ### Reloading
 Usually you have to manually start the gun reload by pressing the appropriate key (it's `v` if not rebound).<br>The gun will only reload when held and any reload progress is cancelled when you switch your held item. During reload an progress indicator will be drawn around the crosshair and the gun will constantly check if enough materials are available to reload the gun. Only once the reload is completed will the required materials be consumed and the ammo set to max.
