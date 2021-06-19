@@ -7,6 +7,13 @@
 - Entity Storage Bag
 - [[Injection Device]]
 
+## Armor
+- Oculi of Unveiling
+  - night vision
+  - prevents blindness
+  - highlights nearby Entities with different colors (red: monsters, green: animals)
+    - when equipped press `ctrl + v` to toggle 
+
 ## Weapons
 - Claws
     - Leech Claw: reduced attack distance but leaches enemy health
