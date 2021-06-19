@@ -12,7 +12,7 @@ Projectile Damage |How much damage one projectile will deal
 
 ### Reloading
 Usually you have to manually start the gun reload by pressing the appropriate key (it's `v` if not rebound).<br>The gun will only reload when held and any reload progress is cancelled when you switch your held item. During reload an progress indicator will be drawn around the crosshair and the gun will constantly check if enough materials are available to reload the gun. Only once the reload is completed will the required materials be consumed and the ammo set to max.
-> **Note:** The guns will always consume the full price to reload ammo regardless how full your ammo is
+> **Note:** guns will always consume the full price to reload ammo regardless how full your ammo is
 
 <img src="https://github.com/Elenterius/Biomancy/blob/main/media/tooth_gun_enchanted.png?raw=true" alt="Tooth Gun Stats" align="right" width="50%">
 
