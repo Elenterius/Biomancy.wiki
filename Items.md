@@ -17,14 +17,18 @@
     - combine with splash potion in crafting table
     - sneak click to pick back up once thrown
 
-## Material
+## Materials
+- Crushed Biomass
 - Nutrient Paste & Nutrient Bar (solid [[Biofuel]])
 - Digestate
   - compostable item, 70% chance to increase composter level
   - used to craft clay and dirt
-- Keratin Filaments
-  - obtained from [[decomposing|Decomposer]] items containing Keratin such as Scutes, Leather, Wool, String, Feathers, etc.
-- Coarse Oxide Powder
-  - obtained from [[decomposing|Decomposer]] items containing Oxides such as Iron, Gold, Bones, Eggs, Red Sand, etc.
-- Silicate Paste
-  - obtained from [[decomposing|Decomposer]] items containing Silicates such as Gems, Shells, Redstone, Glowstone Dust, Andesite, Diorite, Granite, etc.
+- Keratin Filaments, obtained from [[decomposing|Decomposer]] items containing Keratin such as Scutes, Leather, Wool, String, Feathers, etc.
+- Coarse Oxide Powder, obtained from [[decomposing|Decomposer]] items containing Oxides such as Iron, Gold, Bones, Eggs, Red Sand, etc.
+- Silicate Paste, obtained from [[decomposing|Decomposer]] items containing Silicates such as Gems, Shells, Redstone, Glowstone Dust, Andesite, Diorite, Granite, etc.
+- Mutagenic Bile, obtained from [[decomposing|Decomposer]] items such as Warped Fungus, Warped Roots, Warped Wart, etc.
+- Rejuvenating Mucus
+- Eroding Bile
+- Hormone Rich Bile, obtained from [[decomposing|Decomposer]] items such as Ink Sacs, Rabbit Feet, Ghast Tears, Spider Eyes, Honeycombs, Slime Balls, etc. 
+- Biometal
+- Stitched Skin, made from Skin Chunks and can be smoked to obtain leather
