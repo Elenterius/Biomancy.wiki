@@ -34,5 +34,8 @@ Guns are enchantable and accept some vanilla enchantments.
 - attempts to auto reload after the last tooth was shoot
 
 ## Withershot
-- shoots small wither skulls that explode on impact
+- shoots small wither skulls that behave like the projectiles from the Wither Boss
+  - explode on impact
+  - on kill, heal the shooter by 62.5% of the projectile damage
+  - applies a short duration of the wither potion effect
 - consumes 1x Wither Skull to reload ammo
