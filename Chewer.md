@@ -1,3 +1,5 @@
+<img src="https://github.com/Elenterius/Biomancy/wiki/media/chewer_block.png" align="right" width="10%" title="Chewer" alt="Chewer Bio-Machine Block"/>
+
 The Chewer is a bio-machine that chews things, effectively crushing them into smaller parts.
 - consumes 2 [[Biofuel]] per tick
 - turns [[Raw Biomass|Biomass#raw-biomass]] into [[Crushed Biomass|Biomass#crushed-biomass]]
