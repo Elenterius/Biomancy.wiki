@@ -1,3 +1,5 @@
+<img src="https://github.com/Elenterius/Biomancy/wiki/media/digester_block.png" align="right" width="10%" title="Digester" alt="Digester Bio-Machine Block"/>
+
 The Digester is a bio-machine that converts [[Raw Biomass|Biomass#raw-biomass]] or [[Crushed Biomass|Biomass#crushed-biomass]] into solid [[Biofuel]] (Nutrient Paste) and an optional byproduct known as [[Digestate|Items]].
 
 To convert the biomass into biofuel the digester consumes 1 unit of water per tick.
