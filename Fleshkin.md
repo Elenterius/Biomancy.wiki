@@ -1,4 +1,4 @@
-<img src="https://github.com/Elenterius/Biomancy/blob/dev/media/fleshkin.png?raw=true" width="45%" align="right">
+<img src="https://github.com/Elenterius/Biomancy/blob/main/media/fleshkin.png?raw=true" width="45%" align="right">
 
 A Fleshkin is a aggressive pet only loyal to its Creator and hostile to other Players that are not on the same Team.
 - can equip armor and weapons
