@@ -2,10 +2,12 @@
 
 The Digester is a bio-machine that converts [[Raw Biomass|Biomass#raw-biomass]] or [[Crushed Biomass|Biomass#crushed-biomass]] into solid [[Biofuel]] (Nutrient Paste) and an optional byproduct known as [[Digestate|Items]].
 
-To convert the biomass into biofuel the digester consumes 1 unit of water per tick.
-Has a Water capacity of 32,000 units of Water
+- consumes 1 unit of water per tick
+- can store 32,000 units of Water
+- on successful crafting emits a redstone pulse (2 game ticks, strength 15)
+- comparators will emit a signal strength of 15 while crafting
 
-
+## Recipes
 Input |Ticks |Output |Output Amount |Byproduct |Byproduct Amount |Byproduct Chance
 ------|------|-------|--------------|----------|-----------------|----------------
 Crushed Biomass|200|Nutrient Paste|1|Digestate|1|1.0
