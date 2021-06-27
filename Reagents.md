@@ -28,7 +28,9 @@ Reverses growth of Plants and Mobs.
 Induce growth for Mobs and Plants, even for reeds, cactus & nether wart.
 
 ## Cleansing Serum
-Removes all potion effects, removes genetic material from flesh blobs.
+- removes all potion effects
+- removes genetic material from flesh blobs
+- insta-cures villager zombies
 
 ## Decay Serum
 Causes flesh eating disease and strongly affects zombies.
