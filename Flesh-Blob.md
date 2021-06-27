@@ -6,7 +6,7 @@ The Flesh Blob is a artificially created creature that is the main source for [[
 - larger flesh blobs drop more [[Flesh Blocks|Blocks]] as loot
 - has a chance to drop a [[Oculus|Items]] and/or a [[Stomach|Items]]
 - can be injected with genetic material of several creatures using an [[Injection Device]]
-  - Warning: may explode if too much genetic material was injected or the flesh blob larger than half its max size 
+  - **Warning**: may **explode** if too much genetic material was injected or the flesh blob larger than half its max size 
 
 ## Creation Process
 <img src="https://github.com/Elenterius/Biomancy/blob/dev/media/flesh_block_recipe.gif?raw=true" alt="Flesh Cube" width="40%" align="right"/>
