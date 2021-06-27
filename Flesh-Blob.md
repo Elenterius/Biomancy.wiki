@@ -1,4 +1,4 @@
-<img src="https://github.com/Elenterius/Biomancy/blob/dev/media/flesh_cube_sus.png?raw=true" alt="Flesh Cube" width="40%" align="right"/>
+<img src="https://github.com/Elenterius/Biomancy/blob/main/media/flesh_cube_sus.png?raw=true" alt="Flesh Cube" width="40%" align="right"/>
 
 The Flesh Blob is a artificially created creature that is the main source for [[Flesh Blocks|Blocks]].
 - will pick up food and eat it
@@ -9,7 +9,7 @@ The Flesh Blob is a artificially created creature that is the main source for [[
   - **Warning**: may **explode** if too much genetic material was injected or the flesh blob is larger than half its max size 
 
 ## Creation Process
-<img src="https://github.com/Elenterius/Biomancy/blob/dev/media/flesh_block_recipe.gif?raw=true" alt="Flesh Cube" width="40%" align="right"/>
+<img src="https://github.com/Elenterius/Biomancy/blob/main/media/flesh_block_recipe.gif?raw=true" alt="Flesh Cube" width="40%" align="right"/>
 
 Click an empty cauldron with raw meat and fill it up.
 Add the bone meal and as the last step add the healing potion. If you did everything correctly potion particles will rise from the cauldron. If the flesh blob creation failed the flesh will turn pink and you can click the cauldron to retrieve the block.
