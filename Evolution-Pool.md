@@ -1,3 +1,5 @@
+<img src="https://github.com/Elenterius/Biomancy/wiki/media/evolution_pool_block.png" align="right" width="10%" title="Chewer" alt="Chewer Bio-Machine Block"/>
+
 The Evolution Pool is a multi-block bio-machine that uses [[Mutagenic Bile|Items]] as fuel to craft Items.
 - consumes 2 units of Mutagen per Tick
 - Mutagenic Bile is worth 200 units of Mutagen
