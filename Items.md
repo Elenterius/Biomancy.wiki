@@ -15,6 +15,8 @@
     - when equipped press `ctrl + v` to toggle 
 
 ## Weapons
+<img src="https://github.com/Elenterius/Biomancy/wiki/media/long_range_claw_1_item.png" align="right" width="10%" title="Chewer" alt="Chewer Bio-Machine Block"/>
+
 - Claws
     - Leech Claw: reduced attack distance but leaches enemy health
     - Long Range Claw: features greater attack distance on critical hit, aoe harvest for blocks
