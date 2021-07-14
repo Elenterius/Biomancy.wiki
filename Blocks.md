@@ -21,5 +21,6 @@ Only authorized Users can use ownable Blocks. Use an [[Oculus Key|Items]] to add
 
 - [[Digester]]
 - [[Chewer]]
+- [[Gland]]
 - [[Decomposer]]
 - [[Evolution Pool]]
