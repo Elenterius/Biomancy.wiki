@@ -1,10 +1,11 @@
-Welcome to the Biomancy wiki for v1.0.0-**beta.3**!
+Welcome to the Biomancy wiki for v1.0.0-**beta.4**!
 
 [[Getting Started]]
 
 Bio-Machines
-- [[Digester]]
 - [[Chewer]]
+- [[Digester]]
+- [[Gland]]
 - [[Decomposer]]
 - [[Evolution Pool]]
 
