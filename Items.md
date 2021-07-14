@@ -15,13 +15,16 @@
     - when equipped press `ctrl + v` to toggle 
 
 ## Weapons
-<img src="https://github.com/Elenterius/Biomancy/wiki/media/long_range_claw_1_item.png" align="right" width="10%" title="Chewer" alt="Chewer Bio-Machine Block"/>
+<img src="https://github.com/Elenterius/Biomancy/wiki/media/long_range_claw_1_item.png" align="right" width="10%" title="Long Reach Claws" alt=""/>
 
 - Claws
     - Leech Claw: reduced attack distance but leaches enemy health
     - Long Range Claw: features greater attack distance on critical hit, aoe harvest for blocks
 - Blighbringer Axe: reduces max health of enemies if your health is below 75% of the max health of the enemy
 - [[Projectile Weapons]]
+
+<img src="https://github.com/Elenterius/Biomancy/wiki/media/boomling_entity.png" align="right" width="10%" title="Boomling" alt="Boomling"/>
+
 - Boomling-nade (heat seeking potion)
     - combine with splash potion in crafting table
     - sneak click to pick back up once thrown
