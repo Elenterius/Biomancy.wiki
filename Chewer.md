@@ -1,7 +1,7 @@
 <img src="https://github.com/Elenterius/Biomancy/wiki/media/chewer_block.png" align="right" width="10%" title="Chewer" alt="Chewer Bio-Machine Block"/>
 
 The Chewer is a bio-machine that chews things, effectively crushing them into smaller parts.
-- consumes 2 [[Nutrient Slurry|Biofuel]] per tick
+- consumes 2 mb of [[Nutrient Slurry|Biofuel]] per tick
 - can store 32,000 mb of [[Nutrient Slurry|Biofuel]]
 - on successful crafting emits a redstone pulse (2 game ticks, strength 15)
 - comparators will emit a signal strength of 15 while crafting
