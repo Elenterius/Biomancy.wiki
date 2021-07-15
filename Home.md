@@ -5,7 +5,7 @@ Welcome to the Biomancy wiki for v1.0.0-**beta.4**!
 [[Items]]
 
 [[Blocks]]
-- [[Machines|Blocks]]
+- [[Machines|Blocks#bio-machines]]
 
 [[Mobs]]
 
