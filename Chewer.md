@@ -3,7 +3,7 @@
 The Chewer is a bio-machine that chews things, effectively crushing them into smaller parts.
 - consumes 2 [[Biofuel]] per tick
 - turns [[Raw Biomass|Biomass#raw-biomass]] into [[Crushed Biomass|Biomass#crushed-biomass]]
-- can store 32,000 units of Biofuel
+- can store 32,000 units of [[Nutrient Slurry|Biofuel]]
 - on successful crafting emits a redstone pulse (2 game ticks, strength 15)
 - comparators will emit a signal strength of 15 while crafting
 
