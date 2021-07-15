@@ -10,7 +10,7 @@ The Chewer is a bio-machine that chews things, effectively crushing them into sm
 ## Crushed Biomass Production
 Input          |Ticks |Output         |Output Amount
 ---------------|------|---------------|-------------
-Poor Biomass   |100   |Crushed Biomass|2
-Average Biomass|190   |Crushed Biomass|4
-Good Biomass   |275   |Crushed Biomass|6
+Poor Biomass   |105   |Crushed Biomass|2
+Average Biomass|195   |Crushed Biomass|4
+Good Biomass   |272   |Crushed Biomass|6
 Superb Biomass |300   |Crushed Biomass|8
