@@ -13,9 +13,15 @@ Either a [[Flesh Blob]] spawns that you kill for the [[Flesh Block|Blocks]] **or
 
 # Getting A Stomach
 When an adult Animal is killed by a player it has an 40% chance to drop its stomach.
-[[Flesh Blobs|Flesh Blob]] also have a low chance to drop their stomach.
+[[Flesh Blobs|Flesh Blob]] also have a low chance to drop their stomach. 
 
-# Getting Biofuel
-Next you have to craft a [[Digester]]. The [[Digester]] takes in [[Biomass]] and produces [[Nutrient Paste|Items]] which is a [[Biofuel]] that is used to power the [[Chewer]] and [[Decomposer]].
+Later on a stomach can also be crafted from combining chunks of skin.
 
-You can utilize the [[Chewer]] to produce [[Crushed Biomass|Biomass]] for a more efficient way to produce [[Biofuel]] with the [[Digester]].
+# Getting Fuel
+Next you have to craft a [[Digester]]. The [[Digester]] takes in [[Biomass]] and produces fluid [[Nutrient Slurry|Biofuel]] which is a [[Biofuel]] that is used to power the [[Chewer]] and [[Decomposer]].
+
+> Note: If you have a mod installed that has fluid pipes you can use them to transfer fluids between the machines.
+
+You can utilize the [[Chewer]] to produce [[Crushed Biomass|Biomass]] for a more efficient way to produce [[Nutrient Slurry|Biofuel]] with the [[Digester]].
+
+<img src="https://github.com/Elenterius/Biomancy/wiki/media/digester_chewer_synergy.png" alt="digester chewer synergy" width="50%"/>
