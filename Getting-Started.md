@@ -18,10 +18,15 @@ When an adult Animal is killed by a player it has an 40% chance to drop its stom
 Later on a stomach can also be crafted from combining chunks of skin.
 
 # Getting Fuel
+
+<img src="https://github.com/Elenterius/Biomancy/wiki/media/digester_chewer_synergy.png" align="right" alt="digester chewer synergy" width="42%"/>
+
 Next you have to craft a [[Digester]]. The [[Digester]] takes in [[Biomass]] and produces fluid [[Nutrient Slurry|Biofuel]] which is a [[Biofuel]] that is used to power the [[Chewer]] and [[Decomposer]].
+
+To get solid fuel you can attach a [[Gland]] to the digester to produce [[Nutrient Paste|Biofuel]].
 
 > Note: If you have a mod installed that has fluid pipes you can use them to transfer fluids between the machines.
 
 You can utilize the [[Chewer]] to produce [[Crushed Biomass|Biomass]] for a more efficient way to produce [[Nutrient Slurry|Biofuel]] with the [[Digester]].
 
-<img src="https://github.com/Elenterius/Biomancy/wiki/media/digester_chewer_synergy.png" alt="digester chewer synergy" width="50%"/>
+> Note: You can attach a Digester to a Chewer
