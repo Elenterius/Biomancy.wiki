@@ -13,7 +13,7 @@ Only authorized Users can use ownable Blocks. Use an [[Oculus Key|Items]] to add
 
 ### Flesh Chest
 Storage capacity of a large chest inside one block. Keeps it's inventory when mined.
-<br>
+
 <img src="https://github.com/Elenterius/Biomancy/wiki/media/gulge_block.png" align="right" width="8%" title="Deep Gulge" alt="Deep Gulge Block"/>
 
 ### Deep Gulge
