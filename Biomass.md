@@ -14,4 +14,4 @@ superb_biomass||CAKE, PUMPKIN_PIE, RABBIT_STEW, BEETROOT_SOUP, POISONOUS_POTATO,
 # Crushed Biomass
 Crushed Biomass is an actual Item that is created by processing _Raw Biomass_ in a [[Chewer]].
 
-It can be put in a [[Digester]] to produce [[Biofuel]].
+It can be put in a [[Digester]] to produce [[Nutrient Slurry|Biofuel]].
