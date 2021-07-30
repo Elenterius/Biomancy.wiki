@@ -13,7 +13,7 @@ Either a [[Flesh Blob]] spawns that you kill for the [[Flesh Block|Blocks]] **or
 
 # Getting A Stomach
 When an adult Animal is killed by a player it has an **10% chance** to drop its stomach.
-[[Flesh Blobs|Flesh Blob]] also have a low chance to drop their stomach. 
+[[Flesh Blobs|Flesh Blob]] have a greater chance to drop a stomach. 
 
 Later on a stomach can also be crafted from combining chunks of skin.
 
