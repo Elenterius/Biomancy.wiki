@@ -9,4 +9,4 @@
   - Silk Sheep
   - Thick Sheep
 - Boomling (Pet/Weapon)
-  - A heat seeking potion delivery system. Combine with splash potion in crafting table to set potion effect. Sneak click to pick back up once thrown.
+  - A living "proximity mine" that leaps at any mob that is not part of its Team and explodes into an AOE Potion Effect Cloud (lingering potion)
