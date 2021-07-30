@@ -25,9 +25,10 @@
 
 <img src="https://github.com/Elenterius/Biomancy/wiki/media/boomling_entity.png" align="right" width="10%" title="Boomling" alt="Boomling"/>
 
-- Boomling-nade (heat seeking potion)
-    - combine with splash potion in crafting table
-    - sneak click to pick back up once thrown
+- Boomling (proximity potion mine)
+    - leaps at victims and explodes into an AOE potion effect cloud (lingering potion)
+    - combine with potion in crafting table
+    - sneak click to pick back up once placed
 
 ## Materials
 - Crushed Biomass
@@ -44,3 +45,4 @@
 - Hormone Rich Bile, obtained from [[decomposing|Decomposer]] items such as Ink Sacs, Rabbit Feet, Ghast Tears, Spider Eyes, Honeycombs, Slime Balls, etc. 
 - Biometal
 - Stitched Skin, made from Skin Chunks and can be smoked to obtain leather
+- Milk Coagulum, milk curd/gel that is useful for making fuel or crafting cleansing serum
