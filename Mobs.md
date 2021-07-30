@@ -3,10 +3,9 @@
 - Oculus Observer
 - Cow
   - Failed Cow
-  - Nutrient Slurry Cow
+  - Nutrient Slurry Cow: slowly produces nutrient slurry by eating grass
 - Sheep
   - Failed Sheep
-  - Silk Sheep
-  - Thick Sheep
-- Boomling (Pet/Weapon)
-  - A living "proximity mine" that leaps at any mob that is not part of its Team and explodes into an AOE Potion Effect Cloud (lingering potion)
+  - Silk Sheep: produces string instead of wool
+  - Thick Sheep: its fleece keeps growing resulting in a greater wool yield, increases the size and weight of the entity
+- Boomling: A living "proximity mine" that leaps at any mob that is not part of its Team and explodes into an AOE Potion Effect Cloud (lingering potion)
