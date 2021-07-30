@@ -24,6 +24,6 @@ Ingredient List:
 >**Note:** It's also possible to drop a meat item into an empty cauldron. Once the cauldron has meat inside it, you can throw the other ingredients in. The last one should be the potion(s).
 
 ## Cloning Mobs
-By injecting a Flesh Blob with a [[Blood Sample|Reagents]] of a Living Entity and [[Mutagen Serum|Reagents]] it can be cloned.
+By injecting a Flesh Blob with a [[Blood Sample|Reagents]] of a Living Entity and [[Mutagen Serum|Reagents#mutagen-serum]] it can be cloned.
 ### Boomling Creation
 A [[Boomling|Mobs]] is created by injecting Creeper and Cave Spider [[Blood Samples|Reagents]].
