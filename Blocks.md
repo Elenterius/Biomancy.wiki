@@ -26,7 +26,7 @@ A deep storage sac that stores up to 32k items of a single type and keeps it's i
 Machine             |Fuel                           |Function
 --------------------|-------------------------------|---------------
 [[Chewer]]          |[[Nutrient Slurry\|Biofuel]]   |crushes things
-[[Gland]]           |[[Nutrients Slurry\|Biofuel]]  |solidifies fluids
+[[Gland]]           |n/a                            |solidifies fluids
 [[Decomposer]]      |[[Nutrients Slurry\|Biofuel]]  |deconstructs things into their base components
 [[Digester]]        |Water                          |produces [[Nutrient Slurry\|Biofuel]]
 [[Evolution Pool]]  |Mutagenic Bile                 |craft things
