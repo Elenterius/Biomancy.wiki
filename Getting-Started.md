@@ -29,4 +29,4 @@ To get solid fuel you can attach a [[Gland]] to the digester to produce [[Nutrie
 
 You can utilize the [[Chewer]] to produce [[Crushed Biomass|Biomass]] for a more efficient way to produce [[Nutrient Slurry|Biofuel]] with the [[Digester]].
 
-> Note: You can attach a Digester to a Chewer to create a compact nutrient slurry factory. 
+> Note: You can attach a Digester to a Chewer to create a compact nutrient slurry factory. Since the digester will pull crushed biomass from the Chewer and eject any produced nutrient slurry back.
