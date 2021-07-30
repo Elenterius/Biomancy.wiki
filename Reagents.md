@@ -19,6 +19,7 @@ Supported Mob |Mutation Result
 Villager      |Pillager
 Guardian      |Elder Guardian
 Sheep         |Silk Wool (25%), Thick Wool (16%) , Chroma Wool (4%) or Failed Sheep (35%)
+Cow           |Nutrient Slurry Cow, Failed Cow
 Animals       |Flesh Blob
 
 ## Rejuvenation Serum
