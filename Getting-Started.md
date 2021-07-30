@@ -12,7 +12,7 @@ Click an empty cauldron with raw meat and fill it up. Add the bone meal and as t
 Either a [[Flesh Blob]] spawns that you kill for the [[Flesh Block|Blocks]] **or** a flesh block was formed in the cauldron which is retrieved by right clicking the cauldron.
 
 # Getting A Stomach
-When an adult Animal is killed by a player it has an 40% chance to drop its stomach.
+When an adult Animal is killed by a player it has an **10% chance** to drop its stomach.
 [[Flesh Blobs|Flesh Blob]] also have a low chance to drop their stomach. 
 
 Later on a stomach can also be crafted from combining chunks of skin.
