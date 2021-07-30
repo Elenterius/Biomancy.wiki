@@ -7,3 +7,7 @@ It's mainly used to convert fluid [[Nutrient Slurry|Biofuel]] into solid [[Nutri
 - can store 32,000 mb of fluid
 - on successful crafting emits a redstone pulse (2 game ticks, strength 15)
 - comparators will emit a signal strength of 15 while crafting
+
+### Recipes
+- Nutrient Slurry --> Nutrient Paste
+- Milk --> Milk Coagulum
