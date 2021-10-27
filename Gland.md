@@ -9,5 +9,5 @@ It's mainly used to convert fluid [[Nutrient Slurry|Biofuel]] into solid [[Nutri
 - comparators will emit a signal strength of 15 while crafting
 
 ### Recipes
-- Nutrient Slurry --> Nutrient Paste
-- Milk --> Milk Coagulum
+- Nutrient Slurry → Nutrient Paste
+- Milk → [[Milk Coagulum|Items#Materials]]

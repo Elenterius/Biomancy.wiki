@@ -4,15 +4,21 @@
     - on sneak click takes/put items from/in offhand
     - Devour Mode: take items from player inventory and store them; on right click of a block with an inventory extract items from it
     - Replenish Mode: refill items in player main/off-hand; on right click of a block with an inventory fill it with items
-- Entity Storage Bag
+- Small Entity Storage Bag
+- Large Entity Storage Bag
 - [[Injection Device]]
+- Larynx Flute
+  - use on a mob to copy and store the mob's sound effects (ambient, hurt, death)
+  - the stored sounds can be played by holding down in hand
+  - use the keybinding to switch between the sound effects of the mob
+  - used by the [[Voice Box|Blocks#Voice Box]] to play mob sounds on demand using redstone
 
 ## Armor
 - Oculi of Unveiling
   - night vision
   - prevents blindness
   - highlights nearby Entities with different colors (red: monsters, green: animals)
-    - when equipped press `ctrl + v` to toggle 
+    - when equipped press `ctrl + v` to toggle
 
 ## Weapons
 <img src="https://github.com/Elenterius/Biomancy/wiki/media/long_range_claw_1_item.png" align="right" width="10%" title="Long Reach Claws" alt=""/>
@@ -43,7 +49,9 @@
 - Mutagenic Bile, obtained from [[decomposing|Decomposer]] items such as Warped Fungus, Warped Roots, Warped Wart, etc.
 - Rejuvenating Mucus
 - Eroding Bile
-- Hormone Rich Bile, obtained from [[decomposing|Decomposer]] items such as Ink Sacs, Rabbit Feet, Ghast Tears, Spider Eyes, Honeycombs, Slime Balls, etc. 
+- Hormone Rich Bile, obtained from [[decomposing|Decomposer]] items such as Ink Sacs, Rabbit Feet, Ghast Tears, Spider Eyes, Honeycombs, Slime Balls, etc.
 - Biometal
 - Stitched Skin, made from Skin Chunks and can be smoked to obtain leather
-- Milk Coagulum, milk curd/gel that is useful for making fuel or crafting cleansing serum
+- Milk Coagulum
+  - milk curd/gel that is useful for making fuel or crafting cleansing serum
+  - can be eaten to **cure** potion effects that are curable with milk
