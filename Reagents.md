@@ -15,14 +15,15 @@ Contains genetic material of a living Entity.
 
 ## Mutagen Serum
 Induces mutations in [[Flesh Blobs|Flesh Blob#cloning-mobs]] and some other mobs.
+- applies the [[Ravenous Hunger|Status Effects]] Effect to the player and unsupported mobs
 
-Supported Mob |Mutation Result
+Supported Mob |Mutation Result + Chance
 --------------|---------------
-Villager      |Pillager
-Guardian      |Elder Guardian
+Villager      |Pillager (100%)
+Guardian      |Elder Guardian (100%)
 Sheep         |Silk Wool (25%), Thick Wool (16%) , Chroma Wool (4%) or Failed Sheep (35%)
-Cow           |Nutrient Slurry Cow, Failed Cow
-Animals       |Flesh Blob
+Cow           |Nutrient Slurry Cow (25%), Failed Cow (55%)
+Animals       |Flesh Blob (40%)
 
 ## Rejuvenation Serum
 Reverses growth of Plants and Mobs.
@@ -31,12 +32,15 @@ Reverses growth of Plants and Mobs.
 Induce growth for Mobs and Plants, even for reeds, cactus & nether wart.
 
 ## Cleansing Serum
-- **removes** all potion effects (even incurable ones)
+- **removes** all Effects (even incurable ones)
 - removes genetic material from flesh blobs
 - instantly cures villager zombies
+- turns wither skeleton into normal skeleton
 
 ## Decay Serum
-- Living entities become afflicted with the _Flesh Eating Disease_ (Status Effect) which strongly affects zombies.
+- Affected Entities
+  - converts Zombie & Zombie Horse into their Skeleton version
+  - Living entities become afflicted with the [[Necrotizing Flesh|Status Effects]] Effect
 - Affected Blocks
   - converts _FLesh Block_ into _Necrotic Flesh Block_
   - converts _Sapling_ into _Dead Bush_
@@ -45,3 +49,6 @@ Induce growth for Mobs and Plants, even for reeds, cactus & nether wart.
 
 ## Absorption Stimulant
 Grants stackable absorption health points.
+
+## Adrenaline Serum
+Applies [[Adrenaline Rush|Status Effects]] Effect to living entities for 120sec
