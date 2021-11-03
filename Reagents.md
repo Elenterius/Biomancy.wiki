@@ -51,4 +51,5 @@ Induce growth for Mobs and Plants, even for reeds, cactus & nether wart.
 Grants stackable absorption health points.
 
 ## Adrenaline Serum
-Applies [[Adrenaline Rush|Status Effects]] Effect to living entities for 120sec
+Applies [[Adrenaline Rush|Status Effects]] Effect to living entities for 120sec.
+- removes [[Adrenal Fatigue|Status Effects]] Effect but loses duration in exchange
