@@ -1,1 +1,1 @@
-### Note: The Wiki is only for v1.0.0-beta.8
+### Note: The Wiki is only for v1.0.0-beta.8b
