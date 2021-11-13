@@ -3,14 +3,21 @@
 - Oculus Observer
 - Cow
   - Failed Cow
+    - can't produce any milk
   - Nutrient Slurry Cow
-    - slowly produces nutrient slurry by eating grass
+    - produces nutrient slurry (can't be milked infinitely)
+    - eating grass produces 200 mb of nutrient slurry
+    - stores up to 2550 mb of nutrient slurry
+    - udder size indicates how much slurry the cow has
 - Sheep
   - Failed Sheep
+    - can't produce any wool
   - Silk Sheep
     - produces string instead of wool
   - Thick Sheep
     - its fleece keeps growing resulting in a greater wool yield
     - increases the size and weight of the entity
+  - Chroma Sheep
+    - produces randomly colored wool
 - Boomling
   - a living "proximity mine" that leaps at any mob that is not part of its Team and explodes into an AOE Potion Effect Cloud (lingering potion)
