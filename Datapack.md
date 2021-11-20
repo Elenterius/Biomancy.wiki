@@ -16,6 +16,7 @@ To apply data packs globally across all save files in a game instance use https:
 
 # Entity Type Tags
 **directory:** `/biomancy/tags/entity_types`
+
 **directory:** `/forge/tags/entity_types`
 
 # Item Tags
@@ -38,10 +39,13 @@ sugars | items that contains sugar | eating
 stomachs | items that are stomachs | recipe
 
 # Recipes
-All recipes are data pack driven and are defined using JSON files.
-
 **directory:** `/biomancy/recipes/<unique recipe name>.json`
 
+All recipes are data pack driven and are defined using JSON files.
+
+**Recipes:** https://github.com/Elenterius/Biomancy/tree/v1.0.0-beta.8/src/generated/resources/data/biomancy/recipes
+
+## Recipe Types
 recipe | type (id)
 ------ | -----
 Evolution Pool | biomancy:evolution_pool
