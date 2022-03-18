@@ -31,12 +31,14 @@ good_biomass | all items that are worth 600 mb of nutrient slurry | [[Digester]]
 superb_biomass | all items that are worth 800 mb of nutrient slurry | [[Digester]]
 raw_meats | all items that are raw meat (includes fish) | [[Digester]], eating, recipe
 cooked_meats | all items that are cooked meat | [[Digester]], eating, recipe
+<!--
 hormones | all items that are a source of hormones | recipe
 keratins | all items that are a source of keratins | recipe
 oxides | all items that are a source of oxides | recipe
 silicates | all items that are a source of silicates | recipe
 sugars | items that contains sugar | eating
 stomachs | items that are stomachs | recipe
+-->
 
 # Recipes
 **directory:** `/biomancy/recipes/<unique recipe name>.json`
