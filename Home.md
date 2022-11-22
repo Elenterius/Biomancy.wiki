@@ -1,4 +1,4 @@
-Welcome to the Biomancy wiki for v1.0.0-**beta.8b**!
+# Welcome to the Biomancy 1 Wiki
 
 [[Getting Started]]
 
