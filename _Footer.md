@@ -1,1 +1,0 @@
-### Note: The Wiki is only for Biomancy 1
