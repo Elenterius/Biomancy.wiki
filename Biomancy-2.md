@@ -1,1 +1,1 @@
-[[Biomancy-2-Data‐Packs]]
+[[Biomancy-2-Recipes]]
