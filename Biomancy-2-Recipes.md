@@ -12,12 +12,50 @@
 }
 ```
 
+## Digester
+
+|||
+|-------|---------------------|
+|type   | biomancy:decomposing|
+|input  | 1 ingredient        |
+|output | 1 item              |
+
+
+### Structure
+- count is optional
+```json
+{
+  "type": "biomancy:digesting",
+  "ingredient": <object (minecraft ingredient)>,
+  "result": {
+    "count": <int>,
+    "item": <string (registry-key)>
+  },
+  "time": <int (ticks)>
+}
+```
+
+### Example
+```json
+{
+  "type": "biomancy:digesting",
+  "ingredient": {
+    "tag": "forge:seeds"
+  },
+  "result": {
+    "item": "biomancy:nutrient_paste"
+  },
+  "time": 220
+}
+```
+
 ## Decomposer
-```
-type: biomancy:decomposing
-input: 1 ingredient
-outputs: max 6 results
-```
+
+|||
+|-------|---------------------|
+|type   | biomancy:decomposing|
+|input  | 1 ingredient        |
+|output | max 6 items         |
 
 ### Structure
 ```json
