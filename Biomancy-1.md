@@ -1,4 +1,4 @@
-# Biomancy 1 Wiki
+# Wiki
 
 [[Getting Started]]
 
