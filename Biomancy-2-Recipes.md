@@ -1,4 +1,3 @@
-# Recipes
 ## Minecraft Ingredient Object
 ### Item
 ```json
