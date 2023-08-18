@@ -16,5 +16,5 @@
 
 [[Status Effects]]
 
-## Datapacks / Modpacks / Mod-Integration
+### Datapacks / Modpacks / Mod-Integration
 [[Datapack]]
