@@ -1,37 +1,73 @@
-## Minecraft Ingredient Object
-### Item
+Since: Biomancy v2.2.0.0
+
+## Ingredient Object
+### Vanilla Item-Ingredient
 ```json
 {
-    "item": "minecraft:golden_carrot"
+    "item": <string (item registry-key)>
 }
 ```
-### Tag
+### Vanilla Tag-Ingredient
 ```json
 {
-    "tag": "forge:eggs"
+  "tag": <string (tag registry-key)>
+}
+```
+### Extended Item-Ingredient
+```json
+{
+  "count": <int>,
+  "item": <string (item registry-key)>
 }
 ```
 
-## Digester
+### Extended Tag-Ingredient
+```json
+{
+  "count": <int>,
+  "tag": <string (tag registry-key)>
+}
+```
+### Examples
+```json
+//vanilla
+{
+  "item": "minecraft:golden_carrot"
+}
 
-|||
-|-------|---------------------|
-|type   | biomancy:decomposing|
-|input  | 1 ingredient        |
-|output | 1 item              |
+//extended
+{
+  "count": 42,
+  "item": "minecraft:golden_carrot"
+}
+```
+```json
+//vanilla
+{
+  "tag": "forge:eggs"
+}
 
+//extended
+{
+  "count": 42,
+  "tag": "forge:eggs"
+}
+```
 
-### Structure
+## Digester Recipe
+
+### Schema
 - count is optional
 ```json
 {
   "type": "biomancy:digesting",
-  "ingredient": <object (minecraft ingredient)>,
+  "ingredient": <object (vanilla ingredient)>,
   "result": {
     "count": <int>,
     "item": <string (registry-key)>
   },
-  "time": <int (ticks)>
+  "nutrientsCost": <int (nutrients)>,
+  "processingTime": <int (ticks)>
 }
 ```
 
@@ -45,98 +81,197 @@
   "result": {
     "item": "biomancy:nutrient_paste"
   },
-  "time": 220
+  "nutrientsCost": 1,
+  "processingTime": 220,
 }
 ```
 
-## Decomposer
+## Decomposer Recipe
 
-|||
-|-------|---------------------|
-|type   | biomancy:decomposing|
-|input  | 1 ingredient        |
-|output | max 6 items         |
+### Schema
 
-### Structure
 ```json
 {
   "type": "biomancy:decomposing",
-  "input": {
-    "ingredient": <object (minecraft ingredient)>
-  },
-  "outputs": [
+  "ingredient": <object (extended ingredient)>,
+  "nutrientsCost": <int (nutrients)>,
+  "processingTime": <int (ticks)>,
+  "results": [
     {
-      "result": {
-        "count_range": <object (count range)>,
-        "item": <string (registry-key)>
-      }
+      "count_range": <object (count range)>,
+      "item": <string (registry-key)>
     }
-  ],
-  "time": <int (ticks)>
+  ]
 }
 ```
 
-### Example
-```json
-{
-  "type": "biomancy:decomposing",
-  "input": {
-    "count": 1,
-    "ingredient": {
-      "item": "minecraft:chicken"
-    }
-  },
-  "outputs": [
-    {
-      "result": {
-        "count_range": {
-          "type": "constant",
-          "value": 4
-        },
-        "item": "biomancy:flesh_bits"
-      }
-    },
-    {
-      "result": {
-        "count_range": {
-          "type": "uniform",
-          "max": 4,
-          "min": 2
-        },
-        "item": "biomancy:bone_fragments"
-      }
-    },
-    {
-      "result": {
-        "count_range": {
-          "type": "binomial",
-          "n": 5,
-          "p": 0.75
-        },
-        "item": "biomancy:elastic_fibers"
-      }
-    }
-  ],
-  "time": 202
-}
-```
+#### Important Notes! 
+- **The results array can only have 6 entries at maximum**
+- **Combining the max possible count of all result entries shouldn't exceed 384 (6*64)**
+  - This does mean you can have entries that return a count higher than 64 (see Dragon Egg recipe)
 
-## Count Range Types
-### Constant
+### Count Range Types
+#### Constant
 ```json
 "type": "constant",
 "value": <int>
 ```
-### Uniform Distribution
+#### Uniform Distribution
 - min and max values are inclusive
 ```json
 "type": "uniform",
 "min": <int>,
 "max": <int>
 ```
-### Binomial Distribution
+#### Binomial Distribution
 ```json
 "type": "binomial",
 "n": <int>,
 "p": <float>
+```
+
+### Example
+```json
+{
+  "type": "biomancy:decomposing",
+  "ingredient": {
+    "count": 1,
+    "item": "minecraft:chicken"
+  },
+  "nutrientsCost": 1,
+  "processingTime": 202,
+  "results": [
+    {
+      "count_range": {
+        "type": "constant",
+        "value": 4
+      },
+      "item": "biomancy:flesh_bits"
+    },
+    {
+      "count_range": {
+        "type": "uniform",
+        "max": 4,
+        "min": 2
+      },
+      "item": "biomancy:bone_fragments"
+    },
+    {
+      "count_range": {
+        "type": "binomial",
+        "n": 5,
+        "p": 0.75
+      },
+      "item": "biomancy:elastic_fibers"
+    }
+  ]
+}
+```
+
+## Bio-Forge Recipe
+
+### Schema
+
+```json
+{
+  "type": "biomancy:bio_forging",
+  "bio_forge_tab": <string (registry-key)>,
+  "ingredients": [
+    <object (extended ingredient)>
+  ],
+  "nutrientsCost": <int (nutrients)>,
+  "result": {
+    "item": <string (registry-key)>
+  }
+}
+```
+
+#### Important Notes! 
+- **The ingredients array can only have 5 entries at maximum**
+- The count for a ingredient entry shouldn't exceed the maxmium amount a vanilla player inventory can hold (2304 = 4 * 9 * 64), otherwise it's not craftable by the player
+
+### Bio-Froge Tabs
+- `biomancy:misc`
+- `biomancy:blocks`
+- `biomancy:machines`
+- `biomancy:weapons`
+
+> If you are coding a Mod/Biomancy Add-on than you can add your own custom Tab to the Bio-Forge Tab Registry (biomancy:bio_forge_tab) via code and then use its registry key in the recipe.
+
+### Example
+
+```json
+{
+  "type": "biomancy:bio_forging",
+  "bio_forge_tab": "biomancy:weapons",
+  "ingredients": [
+    {
+      "count": 20,
+      "item": "biomancy:flesh_bits"
+    },
+    {
+      "count": 10,
+      "item": "biomancy:mineral_fragment"
+    },
+    {
+      "count": 3,
+      "item": "biomancy:elastic_fibers"
+    },
+    {
+      "count": 5,
+      "item": "biomancy:tough_fibers"
+    }
+  ],
+  "nutrientsCost": 1,
+  "result": {
+    "item": "biomancy:injector"
+  }
+}
+```
+
+## Bio-Lab Recipe
+
+### Schema
+
+```json
+{
+  "type": "biomancy:bio_brewing",
+  "ingredients": [
+    <object (vanilla ingredient)>
+  ],
+  "reactant": <object (vanilla ingredient)>,
+  "nutrientsCost": <int (nutrients)>,
+  "processingTime": <int (ticks)>,
+  "result": {
+    "item": <string (registry-key)>
+  }
+}
+```
+
+#### Important Notes! 
+- **The ingredients array can only have 4 entries at maximum**
+- The reactant is something akin to a catalyst but is consumed instead
+
+### Example
+
+```json
+{
+  "type": "biomancy:bio_brewing",
+  "ingredients": [
+    {
+      "item": "biomancy:corrosive_additive"
+    },
+    {
+      "item": "biomancy:healing_additive"
+    }
+  ],
+  "nutrientsCost": 2,
+  "processingTime": 160,
+  "reactant": {
+    "item": "biomancy:exotic_compound"
+  },
+  "result": {
+    "item": "biomancy:cleansing_serum"
+  }
+}
 ```
