@@ -1,4 +1,5 @@
-Since: Biomancy v2.2.0.0
+# Since: Biomancy v2.2.0.0
+Tip: All Biomancy Recipes can be extracted from the mod jar with any tool that reads ZIP files
 
 ## Ingredient Object
 ### Vanilla Item-Ingredient
@@ -189,6 +190,8 @@ Since: Biomancy v2.2.0.0
 #### Important Notes! 
 - **The ingredients array can only have 5 entries at maximum**
 - The count for a ingredient entry shouldn't exceed the maxmium amount a vanilla player inventory can hold (2304 = 4 * 9 * 64), otherwise it's not craftable by the player
+
+**Recipes have to be unlocked by the Player to show up in the Bio-Forge (e.g. add a recipe reward advancement that rewards the recipe on having any of the ingredients in the inventory)** 
 
 ### Bio-Froge Tabs
 - `biomancy:misc`
