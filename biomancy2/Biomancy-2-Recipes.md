@@ -98,7 +98,7 @@ Since: Biomancy v2.2.0.0
   "processingTime": <int (ticks)>,
   "results": [
     {
-      "count_range": <object (count range)>,
+      "countRange": <object (count range)>,
       "item": <string (registry-key)>
     }
   ]
@@ -142,14 +142,14 @@ Since: Biomancy v2.2.0.0
   "processingTime": 202,
   "results": [
     {
-      "count_range": {
+      "countRange": {
         "type": "constant",
         "value": 4
       },
       "item": "biomancy:flesh_bits"
     },
     {
-      "count_range": {
+      "countRange": {
         "type": "uniform",
         "max": 4,
         "min": 2
@@ -157,7 +157,7 @@ Since: Biomancy v2.2.0.0
       "item": "biomancy:bone_fragments"
     },
     {
-      "count_range": {
+      "countRange": {
         "type": "binomial",
         "n": 5,
         "p": 0.75
