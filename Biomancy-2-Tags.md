@@ -13,7 +13,7 @@ Food Items that are made of cooked meat. This tag is primarily used by the Primo
 - `biomancy:fangs`  
 
 ## Block Tags
-- `biomancy:primordial_ecosystem_replaceable`  
+- `biomancy:primordial_ecosystem_replaceable`   
 Blocks that can be replaced with malignant or primal flesh by the spread of malignant flesh veins.
 
 ## Entity Type Tags (Mobs)
@@ -42,5 +42,5 @@ Mobs that are explosive like Creepers, Ghasts, Blazes, Withers, Ender Dragons, e
 Mobs that are mostly made up of bones (skeletons) like Skeleton Horses, Wardens, etc.   
 > The **#minecraft:skeletons** tag is part of this tag by default.
 
-- `biomancy:withered_bone_marrow` 
+- `biomancy:withered_bone_marrow`  
 Mobs that belong into the wither & skeleton category like Wither Skeletons and the Wither
