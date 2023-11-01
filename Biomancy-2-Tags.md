@@ -16,14 +16,31 @@ Food Items that are made of cooked meat. This tag is primarily used by the Primo
 - `biomancy:primordial_ecosystem_replaceable`  
 Blocks that can be replaced with malignant or primal flesh by the spread of malignant flesh veins.
 
-## Entity/Mob Tags
+## Entity Type Tags (Mobs)
 
 ### Despoil Loot 
+Adding a mob to the following tags will make them drop the despoil loot.
 - `biomancy:sharp_fang`  
+Mobs that would have fangs in real life. For example wolves, foxes, bats, cats, ocealots, bears, etc
+
 - `biomancy:sharp_claw`  
+Mobs that would have claws in real life. For example wolves, foxes, bats, cats, ocealots, bears, etc
+
 - `biomancy:sinew`  
-- `biomancy:bile_gland` 
+Generic drop for mobs that still have meat on their bones
+
+- `biomancy:bile_gland`  
+Generic drop for mobs that don't have any specialized glands
+
 - `biomancy:toxin_gland`  
+Mobs that are toxic to players like Cave Spiders, Pufferfish, Bees, etc
+
 - `biomancy:volatile_gland`  
-- `biomancy:bone_marrow` 
+Mobs that are explosive like Creepers, Ghasts, Blazes, Withers, Ender Dragons, etc
+
+- `biomancy:bone_marrow`  
+Mobs that are mostly made up of bones (skeletons) like Skeleton Horses, Wardens, etc.   
+> The **#minecraft:skeletons** tag is part of this tag by default.
+
 - `biomancy:withered_bone_marrow` 
+Mobs that belong into the wither & skeleton category like Wither Skeletons and the Wither
