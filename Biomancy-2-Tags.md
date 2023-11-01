@@ -19,7 +19,7 @@ Blocks that can be replaced with malignant or primal flesh by the spread of mali
 ## Entity Type Tags (Mobs)
 
 ### Despoil Loot 
-Adding a mob to the following tags will make them drop the despoil loot.
+Adding a mob to any of the following tags will make them drop the respective despoil loot.
 - `biomancy:sharp_fang`  
 Mobs that would have fangs in real life. For example wolves, foxes, bats, cats, ocealots, bears, etc
 
