@@ -1,4 +1,4 @@
-Biomancy 2 registers new [Tags](https://minecraft.wiki/w/Tag) which can be added to items, blocks or mobs using datapacks. (KubeJS should also work)
+Biomancy 2 registers new [Tags](https://minecraft.wiki/w/Tag) which can be added to items, blocks or mobs using datapacks.
 
 ## Item Tags
 
