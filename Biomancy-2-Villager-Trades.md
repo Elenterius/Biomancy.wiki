@@ -1,5 +1,6 @@
-## Villager Trades
 Trades can be disabled via [[Biomancy-2-Configs]]
+
+## Villager Trades
 
 ### Butcher
 
@@ -24,7 +25,6 @@ Trades can be disabled via [[Biomancy-2-Configs]]
 | master     | Convert | [[Toxin Gland]] → [[Toxin Extract]] | 1 → 4 | 4        | 8          | 15  |
 
 ## Wandering Trader
-Trades can be disabled via [[Biomancy-2-Configs]]
 
 | Level   | Type | Item                 | Amount | Emeralds | Max Trades | XP  |
 | ------- | ---- | -------------------- | ------ | -------- | ---------- | --- |
