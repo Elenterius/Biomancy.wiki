@@ -1,3 +1,6 @@
+## For Players
+- [[Biomancy-2-Villager-Trades]]
+
 ## For Developers
 Useful information for modpacks, mods and datapacks.
 
