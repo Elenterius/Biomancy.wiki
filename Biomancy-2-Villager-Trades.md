@@ -1,6 +1,6 @@
-# Villager Trades
+## Villager Trades
 
-## Butcher
+### Butcher
 
 | Level | Type | Item                            | Amount | Emeralds | Max Trades | XP  |
 | ----------- | ---------- | ------------------------------- | ------ | -------- | ---------- | --- |
@@ -14,7 +14,7 @@
 | Master      | Sell       | [[Withered Bone Marrow]]        | 1      | 20       | 12         | 30  |
 | Master      | Convert    | [[Volatile Gland]] → [Gunpowder](https://minecraft.wiki/w/Gunpowder) | 1 → 4 | 4        | 8          | 15  |
 
-## Cleric
+### Cleric
 
 | Level      | Type    | Item                                 | Amount | Emeralds | Max Trades | XP  |
 | ---------- | ------- | ------------------------------------ | ------ | -------- | ---------- | --- |
