@@ -10,7 +10,11 @@ Food Items that are made of cooked meat. This tag is primarily used by the Primo
 
 ### For Crafting
 - `biomancy:claws`  
-- `biomancy:fangs`  
+- `biomancy:fangs`
+
+### Primordial Cradle
+- `biomancy:cannot_be_eaten_by_cradle` (since v2.2.7.0)  
+Prevents the item from being consumed & destroyed by the Primordial Cradle.
 
 ## Block Tags
 - `biomancy:primordial_ecosystem_replaceable`   
