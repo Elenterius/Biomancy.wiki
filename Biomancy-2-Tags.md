@@ -17,8 +17,17 @@ Food Items that are made of cooked meat. This tag is primarily used by the Primo
 Prevents the item from being consumed & destroyed by the Primordial Cradle.
 
 ## Block Tags
-- `biomancy:primordial_ecosystem_replaceable`   
+- `biomancy:flesh_replaceable` (renamed since v2.3.0.0, earlier versions use `biomancy:primordial_ecosystem_replaceable`)  
 Blocks that can be replaced with malignant or primal flesh by the spread of malignant flesh veins.
+
+- `biomancy:acid_destructible` (since v2.3.0.0)  
+Blocks that can be destroy by acid fluid on random tick.
+
+- `biomancy:allow_veins_to_attach` (since v2.3.0.0)  
+Force allows flesh veins to attach to these blocks. (this is especially useful for blocks with non-sturdy faces or odd collision box shapes, e.g. farmland)
+
+- `biomancy:disallow_veins_to_attach` (since v2.3.0.0)
+Blocks that should never be covered with flesh veins.
 
 ## Entity Type Tags (Mobs)
 
