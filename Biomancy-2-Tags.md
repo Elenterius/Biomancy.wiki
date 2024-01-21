@@ -17,7 +17,7 @@ Food Items that are made of cooked meat. This tag is primarily used by the Primo
 Prevents the item from being consumed & destroyed by the Primordial Cradle.
 
 ## Block Tags
-- `biomancy:primordial_ecosystem_replaceable` (pre v2.3.0.0)
+- `biomancy:primordial_ecosystem_replaceable` (removed in v2.3.0.0)   
 Blocks that can be replaced with malignant or primal flesh by the spread of malignant flesh veins.
 
 - `biomancy:flesh_replaceable` (since v2.3.0.0)  
