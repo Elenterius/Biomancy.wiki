@@ -21,7 +21,7 @@ Prevents the item from being consumed & destroyed by the Primordial Cradle.
 Blocks that can be replaced with malignant or primal flesh by the spread of malignant flesh veins.
 
 - `biomancy:flesh_replaceable` (since v2.3.0.0)  
-Blocks that can be replaced with malignant or primal flesh by the spread of malignant flesh veins.
+Blocks that can be destroyed by the flesh mound growth and potentially be replaced with malignant or primal flesh by the spread of malignant flesh veins.
 
 - `biomancy:acid_destructible` (since v2.3.0.0)  
 Blocks that can be destroy by acid fluid on random tick.
