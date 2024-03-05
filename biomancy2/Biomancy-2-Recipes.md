@@ -197,7 +197,9 @@ Tip: All Biomancy Recipes can be extracted from the mod jar with any tool that r
 - `biomancy:misc`
 - `biomancy:blocks`
 - `biomancy:machines`
-- `biomancy:weapons`
+- `biomancy:weapons` **deprecated since v2.4.1.0**
+- `biomancy:tools` available since v2.4.1.0  (replacement for `biomancy:weapons`)
+- `biomancy:components` available since v2.4.1.0
 
 > If you are coding a Mod/Biomancy Add-on than you can add your own custom Tab to the Bio-Forge Tab Registry (biomancy:bio_forge_tab) via code and then use its registry key in the recipe.
 
