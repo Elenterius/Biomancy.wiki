@@ -3,6 +3,6 @@ The Bio-Forge utilizes the vanilla progression system and unlocks recipes simila
 
 - There's a chance that you haven't unlocked any recipes yet. Experiment with the Decomposer.
 
-- Disable progression in [Biomancy's config]() or de-install the [NERB](https://modrinth.com/mod/nerb) mod, as it causes issues with Biomancy (and other mods) due to the nature of entirely removing the vanilla recipe book. If you're on a server, you can ask your server admin to either disable NERB, or to .
+- Disable progression in [Biomancy's config|Biomancy-2-Configs] or de-install the [NERB](https://modrinth.com/mod/nerb) mod, as it causes issues with Biomancy (and other mods) due to the nature of entirely removing the vanilla recipe book. If you're on a server, you can ask your server admin to either disable NERB, or to .
 
 > Note: As of v2.3.2.0 Bio-Forge Progression is disabled by default
