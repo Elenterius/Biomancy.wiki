@@ -6,7 +6,7 @@
 
 [recipes]
 	#Determines if the BioForge recipes need to be unlocked to be able to craft them
-	doBioForgeRecipeProgression = true
+	doBioForgeRecipeProgression = false
 
 [trades]
 	#Determines if villagers will sell biomancy items
