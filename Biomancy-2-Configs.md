@@ -20,3 +20,6 @@
 	primalEnergySupplyOfCradle = "LIMITED"
 ```
 Please note that server configs are world specific (and synced from server to client). To apply the same config to each newly created world (in singleplayer) add a `biomancy-server.toml` config into the global `defaultconfigs` folder.
+
+### Note
+**Bio-Forge Progression is disabled by default since v2.3.2.0**
