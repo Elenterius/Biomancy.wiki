@@ -9,6 +9,9 @@
 
 5. Craft Primordial Cradle
 
-6. Sacrifice raw meats and any foods/potions that give [Regeneration](https://minecraft.wiki/w/Regeneration)/[Instant Health](https://minecraft.wiki/w/Instant_Health) potion effects
+6. Sacrifice raw meats and any foods/potions that give [Regeneration](https://minecraft.wiki/w/Regeneration)/[Instant Health](https://minecraft.wiki/w/Instant_Health) potion effects to summon [[Flesh Blobs|Flesh Blob]]
   - the glowing eye indicates if the Cradle has enough life energy
+
+7. Kill [[Flesh Blobs|Flesh Blob]]
+8. Craft the Bio-Forge
 
