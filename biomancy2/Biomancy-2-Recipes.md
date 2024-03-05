@@ -208,7 +208,7 @@ Tip: All Biomancy Recipes can be extracted from the mod jar with any tool that r
 ```json
 {
   "type": "biomancy:bio_forging",
-  "bio_forge_tab": "biomancy:weapons",
+  "bio_forge_tab": "biomancy:misc",
   "ingredients": [
     {
       "count": 20,
