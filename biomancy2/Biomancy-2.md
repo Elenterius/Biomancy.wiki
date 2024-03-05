@@ -1,4 +1,6 @@
+
 ## For Players
+- [[Biomancy‐2‐Common‐Issues]]
 - [[Biomancy-2-Villager-Trades]]
 
 ## For Developers
