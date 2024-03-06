@@ -8,7 +8,7 @@ The Flesh Blob is a artificially created creature that is the main source for [[
 ## Creation Process
 <img src="https://github.com/Elenterius/Biomancy/blob/main/media/flesh_block_recipe.gif?raw=true" alt="Flesh Cube" width="40%" align="right"/>
 
-Fill up the cradle with any kind of meat and any type of item that has life energy properties (e.g. health/regen potion, [[Healing Additive]], [[Rejuvenating Fluid]], [Golden Apple](https://minecraft.wiki/w/Golden_Apple), other items with regeneration or healing effects, etc)
+Fill up the cradle with any kind of meat and any type of item that has life energy properties (e.g. [[Healing Additive]], [[Rejuvenating Fluid]], [Golden Apple](https://minecraft.wiki/w/Golden_Apple) and other potions/foods with [Regeneration](https://minecraft.wiki/w/Regeneration)/[Instant Health](https://minecraft.wiki/w/Instant_Health) effects, etc)
 
 The glowing eye is the indicator for the healing juices and the red layers inside the cradle basin indicate the meat amount.
 
