@@ -1,1 +1,3 @@
-# Despoil Loot (available since v2.5.0.0)
+# Despoil
+
+## Loot Tables (available since v2.5.0.0)
