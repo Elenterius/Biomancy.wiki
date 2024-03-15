@@ -9,13 +9,16 @@
 * [Alex's Caves](https://modrinth.com/mod/alexs-caves)
 * [Pehkui](https://modrinth.com/mod/pehkui)
 
-### Compatibility
+### Default Compatibility
 * [Create](https://modrinth.com/mod/create)
   * Flesh doors/trapdoors work on contraptions/trains
   * Membranes count towards sails
 * Digester accepts any food automatically
 * Raw Meat from: Farmer's Delight, Alex's Mobs
 * [Dramatic Doors](https://modrinth.com/mod/dramatic-doors)
+
+### Other Mods adding Biomancy Compatibility
+- [Spore]()
 
 ## For Developers
 Useful information for modpacks, mods and datapacks.
