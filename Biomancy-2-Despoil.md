@@ -19,6 +19,8 @@
 >[!important]
 > Since v2.5.0.0 despoil loot is loot table driven. Please see [[Biomancy-2-Despoil-Loot-Tables]]
 
+- Claws
+- Fangs
 - Sinew
 - Bile Gland
 - Bone Marrow
