@@ -1,5 +1,5 @@
 # Since: Biomancy v2.2.0.0
-Tip: All Biomancy Recipes can be extracted from the mod jar with any tool that reads ZIP files
+Tip: All Biomancy Recipes can be found atm inside the [mc1.20.1/dev](https://github.com/Elenterius/Biomancy/tree/mc1.20.1/dev) branch
 
 ## Ingredient Object
 ### Vanilla Item-Ingredient
