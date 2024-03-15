@@ -1,15 +1,11 @@
-## For Players
-- [[Biomancy‐2‐Common‐Issues]]
-- [[Biomancy‐2‐Getting‐Started]]
-- [[Biomancy-2-Villager-Trades]]
-
-### Integrations
+## Biomancy
+### Has Integrations for:
 * [JEI](https://modrinth.com/mod/jei)
 * [Alex's Mobs](https://modrinth.com/mod/alexs-mobs)
 * [Alex's Caves](https://modrinth.com/mod/alexs-caves)
 * [Pehkui](https://modrinth.com/mod/pehkui)
 
-### Default Compatibility
+### Has Compatibility for:
 * [Create](https://modrinth.com/mod/create)
   * Flesh doors/trapdoors work on contraptions/trains
   * Membranes count towards sails
@@ -17,8 +13,13 @@
 * Raw Meat from: Farmer's Delight, Alex's Mobs
 * [Dramatic Doors](https://modrinth.com/mod/dramatic-doors)
 
-### Other Mods adding Biomancy Compatibility
-- [Spore]()
+### Other Mods adding Compatibility for Biomancy
+- [Fungal Infection: Spore](https://modrinth.com/mod/fungal-infectionspore)
+
+## For Players
+- [[Biomancy‐2‐Common‐Issues]]
+- [[Biomancy‐2‐Getting‐Started]]
+- [[Biomancy-2-Villager-Trades]]
 
 ## For Developers
 Useful information for modpacks, mods and datapacks.
