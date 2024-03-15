@@ -7,4 +7,5 @@
 - [[Biomancy-2-Despoil]]
 - [[Biomancy-2-Recipes]]
 - [[Biomancy-2-Tags]]
+- [[Biomancy-2-Despoil-Loot-Tables]]
 - [[Biomancy-2-Configs]]
