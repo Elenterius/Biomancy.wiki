@@ -15,6 +15,7 @@
 
 ### Other Mods adding Compatibility for Biomancy
 - [Fungal Infection: Spore](https://modrinth.com/mod/fungal-infectionspore)
+  - adds crafting recipes for spore weapons to the Bio-Forge
 
 ## For Players
 - [[Biomancy‐2‐Common‐Issues]]
