@@ -34,7 +34,11 @@ Blocks that should never be covered with flesh veins.
 
 ## Entity Type Tags (Mobs)
 
-### Despoil Loot 
+### Despoil Loot (removed since v2.5.0.0)
+
+>[!important]
+> **The following tags have been removed (v2.5.0.0) in favor of vanilla loot tables. [[Biomancy-2-Loot-Tables]]**
+
 Adding a mob to any of the following tags will make them drop the respective despoil loot.
 - `biomancy:sharp_fang`  
 Mobs that would have fangs in real life. For example wolves, foxes, bats, cats, ocealots, bears, etc
