@@ -1,5 +1,6 @@
 # Since: Biomancy v2.2.0.0
-Tip: All Biomancy Recipes can be found **atm** under the `mc1.20.1/dev` branch in [Biomancy/src/generated/resources](https://github.com/Elenterius/Biomancy/tree/mc1.20.1/dev/src/generated/resources)
+>[!note]
+> All Biomancy Recipes can be found **atm** under the `mc1.20.1/dev` branch in [Biomancy/src/generated/resources](https://github.com/Elenterius/Biomancy/tree/mc1.20.1/dev/src/generated/resources)
 
 ## Ingredient Object
 ### Vanilla Item-Ingredient
@@ -58,7 +59,6 @@ Tip: All Biomancy Recipes can be found **atm** under the `mc1.20.1/dev` branch i
 ## Digester Recipe
 
 ### Schema
-- count is optional
 ```json
 {
   "type": "biomancy:digesting",
@@ -71,6 +71,8 @@ Tip: All Biomancy Recipes can be found **atm** under the `mc1.20.1/dev` branch i
   "processingTime": <int (ticks)>
 }
 ```
+>[!note] 
+> the `count` field is optional
 
 ### Example
 ```json
@@ -106,10 +108,10 @@ Tip: All Biomancy Recipes can be found **atm** under the `mc1.20.1/dev` branch i
 }
 ```
 
-#### Important Notes! 
-- **The results array can only have 6 entries at maximum**
-- **Combining the max possible count of all result entries shouldn't exceed 384 (6*64)**
-  - This does mean you can have entries that return a count higher than 64 (see Dragon Egg recipe)
+>[!important]
+> - **The results array can only have 6 entries at maximum**
+> - **Combining the max possible count of all result entries shouldn't exceed 384 (6*64)**
+>   - This does mean you can have entries that return a count higher than 64 (see Dragon Egg recipe)
 
 ### Count Range Types
 #### Constant
@@ -117,13 +119,16 @@ Tip: All Biomancy Recipes can be found **atm** under the `mc1.20.1/dev` branch i
 "type": "constant",
 "value": <int>
 ```
+
 #### Uniform Distribution
-- min and max values are inclusive
 ```json
 "type": "uniform",
 "min": <int>,
 "max": <int>
 ```
+>[!note]
+> min and max values are inclusive
+
 #### Binomial Distribution
 ```json
 "type": "binomial",
@@ -187,11 +192,14 @@ Tip: All Biomancy Recipes can be found **atm** under the `mc1.20.1/dev` branch i
 }
 ```
 
-#### Important Notes! 
-- **The ingredients array can only have 5 entries at maximum**
-- The count for a ingredient entry shouldn't exceed the maxmium amount a vanilla player inventory can hold (2304 = 4 * 9 * 64), otherwise it's not craftable by the player
+>[!important] 
+> - **The ingredients array can only have 5 entries at maximum**
+> - The count for a ingredient entry shouldn't exceed the maxmium amount a vanilla player inventory can hold (2304 = 4 * 9 * 64), otherwise it's not craftable by the player
 
-**Recipes have to be unlocked by the Player to show up in the Bio-Forge (e.g. add a recipe reward advancement that rewards the recipe on having any of the ingredients in the inventory)** 
+>[!note]
+> The following requirement has been temporarily removed since v2.4.4
+>
+> ~~Recipes have to be unlocked by the Player to show up in the Bio-Forge (e.g. add a recipe reward advancement that rewards the recipe on having any of the ingredients in the inventory)~~
 
 ### Bio-Froge Tabs
 - `biomancy:misc`
@@ -200,8 +208,6 @@ Tip: All Biomancy Recipes can be found **atm** under the `mc1.20.1/dev` branch i
 - `biomancy:weapons` **deprecated since v2.4.1.0**
 - `biomancy:tools` available since v2.4.1.0  (replacement for `biomancy:weapons`)
 - `biomancy:components` available since v2.4.1.0
-
-> If you are coding a Mod/Biomancy Add-on than you can add your own custom Tab to the Bio-Forge Tab Registry (biomancy:bio_forge_tab) via code and then use its registry key in the recipe.
 
 ### Example
 
@@ -253,9 +259,9 @@ Tip: All Biomancy Recipes can be found **atm** under the `mc1.20.1/dev` branch i
 }
 ```
 
-#### Important Notes! 
-- **The ingredients array can only have 4 entries at maximum**
-- The reactant is something akin to a catalyst but is consumed instead
+>[!important]
+> - **The ingredients array can only have 4 entries at maximum**
+> - The reactant is something akin to a catalyst but is consumed instead
 
 ### Example
 
