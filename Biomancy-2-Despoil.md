@@ -1,0 +1,1 @@
+# Despoil Loot (available since v2.5.0.0)
