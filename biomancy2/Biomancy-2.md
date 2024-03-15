@@ -1,11 +1,10 @@
-## Biomancy
-### Has Integrations for:
+### Biomancy Has Integrations for:
 * [JEI](https://modrinth.com/mod/jei)
 * [Alex's Mobs](https://modrinth.com/mod/alexs-mobs)
 * [Alex's Caves](https://modrinth.com/mod/alexs-caves)
 * [Pehkui](https://modrinth.com/mod/pehkui)
 
-### Has Compatibility for:
+### Biomancy Has Compatibility for:
 * [Create](https://modrinth.com/mod/create)
   * Flesh doors/trapdoors work on contraptions/trains
   * Membranes count towards sails
@@ -13,7 +12,7 @@
 * Raw Meat from: Farmer's Delight, Alex's Mobs
 * [Dramatic Doors](https://modrinth.com/mod/dramatic-doors)
 
-### Other Mods adding Compatibility for Biomancy
+### Other Mods having Compatibility for Biomancy
 - [Fungal Infection: Spore](https://modrinth.com/mod/fungal-infectionspore)
   - adds crafting recipes for spore weapons to the Bio-Forge
 
