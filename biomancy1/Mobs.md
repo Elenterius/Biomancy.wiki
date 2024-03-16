@@ -1,4 +1,4 @@
-- [[Flesh Blob]]
+- Flesh Blob
 - [[Fleshkin]]
 - Oculus Observer
 - Cow
