@@ -1,6 +1,6 @@
 # Since: Biomancy v2.2.0.0
 >[!note]
-> All Biomancy Recipes can be found **atm** under the `mc1.20.1/dev` branch in [Biomancy/src/generated/resources](https://github.com/Elenterius/Biomancy/tree/mc1.20.1/dev/src/generated/resources)
+> All Biomancy Recipes can be found under the `mc1.20.1/prod` branch in [Biomancy/src/generated/resources](https://github.com/Elenterius/Biomancy/tree/mc1.20.1/prod/src/generated/resources)
 
 ## Ingredient Object
 ### Vanilla Item-Ingredient
