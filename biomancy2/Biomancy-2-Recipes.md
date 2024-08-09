@@ -111,7 +111,7 @@
 >[!important]
 > - **The results array can only have 6 entries at maximum**
 > - **Combining the max possible count of all result entries shouldn't exceed 384 (6*64)**
->   - This does mean you can have entries that return a count higher than 64 (see Dragon Egg recipe)
+>   - This does mean you can have entries that return a count higher than 64 (see [Dragon Egg recipe](https://github.com/Elenterius/Biomancy/blob/mc1.20.1/prod/src/generated/resources/data/biomancy/recipes/decomposing/dragon_egg_decomposing.json))
 
 ### Count Range Types
 #### Constant
