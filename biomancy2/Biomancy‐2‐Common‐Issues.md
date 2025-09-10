@@ -1,3 +1,11 @@
+## Unable to make world backups with a **backup mod** because of `biomancy.spatial.db`
+`biomancy.spatial.db` is database file that is exclusively locked when the world it belongs to is loaded.
+
+**You need to configure your backup mod to ignore this file. Or delay the backup of it until the world is shutdown.**
+- [How to ignore files in Simple Backups](https://wiki.chaotictrials.de/docs/wiki/simple-backups/#ignoring-files--folders)
+- [How to ignore files in Adavanced Backups](https://github.com/HeatherComputer/AdvancedBackups?tab=readme-ov-file#ingame)
+
+
 ## The Bio-Forge isn't showing any recipes
 The Bio-Forge utilizes the vanilla progression system and unlocks recipes similar to Vanilla's [doLimitedCrafting](https://minecraft.wiki/w/Recipe_book#Unlocking) gamerule.
 
