@@ -6,7 +6,7 @@
 - [How to ignore files in Adavanced Backups](https://github.com/HeatherComputer/AdvancedBackups?tab=readme-ov-file#ingame)
 
 >[!note]
-> As of v2.8.30-snapshot.0 the mod will make safe backups of the database by itself. The generated backup zip file can be backed up by these mods without issues. The database file still needs to be ignored.
+> As of v2.8.30-snapshot.0 the mod will make safe backups of the database by itself. The generated backup zip file can be backed up by these mods.
 
 ## The Bio-Forge isn't showing any recipes
 The Bio-Forge utilizes the vanilla progression system and unlocks recipes similar to Vanilla's [doLimitedCrafting](https://minecraft.wiki/w/Recipe_book#Unlocking) gamerule.
